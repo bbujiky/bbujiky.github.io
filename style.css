@@ -216,7 +216,7 @@ img {
 /* 4. 회색 띠 영역 (소개 문구) */
 .band {
   padding: 48px 0;
-  background-color: #969696;
+  background-color: #6e6e6e;
   color: #ffffff;
 }
 
@@ -306,7 +306,7 @@ img {
 
 .section-title {
   margin-bottom: 24px;
-  color: #969696;
+  color: #6e6e6e;
   font-size: 28px;
 }
 
@@ -330,7 +330,7 @@ img {
 .shop-card {
   display: block;
   overflow: hidden;
-  background-color: #969696;
+  background-color: #6e6e6e;
   color: #ffffff;
   border-radius: 12px;
   box-shadow: 0 0 0.5px rgba(0, 0, 0, 0.14), 0 1px 1px rgba(0, 0, 0, 0.24);
@@ -356,7 +356,7 @@ img {
 .photo-card-text {
   position: relative;
   padding: 16px 24px;
-  background-color: #969696;
+  background-color: #6e6e6e;
 }
 
 .photo-card-text h3 {
@@ -383,7 +383,7 @@ img {
 
 .shop-text .meta {
   margin: 8px 0 16px;
-  color: #eeeeee;
+  color: #ffffff;
 }
 
 .shop-text strong {
@@ -425,7 +425,7 @@ img {
 }
 
 .split-item.dark {
-  background-color: #969696;
+  background-color: #6e6e6e;
   color: #ffffff;
 }
 
@@ -821,5 +821,16 @@ img {
   .split-title,
   .split-text {
     left: 48px;
+  }
+}
+
+/* 16. 움직임 줄이기 설정을 켠 사용자에게는 슬라이드를 멈추고 첫 사진만 보여주기 */
+@media (prefers-reduced-motion: reduce) {
+  .hero .slide {
+    animation: none;
+  }
+
+  .hero .slide:first-of-type {
+    opacity: 1;
   }
 }
