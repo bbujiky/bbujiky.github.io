@@ -1,4 +1,15 @@
-/* 기본 설정 */
+/* =========================================
+   BAGEL JOURNEY 공통 스타일 (3페이지 공용)
+   컬러: 아이보리 / 블랙 / 화이트 / 그레이 (기획서)
+   글꼴: 제목 세리프(Noto Serif KR), 본문 고딕(Noto Sans KR)
+   UI 참고: 스타벅스 디자인 시스템
+   - 버튼은 50px 알약 모양, 누르면 살짝 작아짐(scale 0.95)
+   - 카드는 12px 둥근 모서리 + 옅은 그림자 2겹
+   - 간격은 8 / 16 / 24 / 32 / 40 / 48 / 64px 단위로 통일
+   - 바깥 여백(거터) 16px → 24px → 40px, 화면이 넓어질수록 커짐
+   ========================================= */
+
+/* 1. 기본 설정 */
 * {
   box-sizing: border-box;
 }
@@ -125,6 +136,50 @@ img {
 
 .hero img {
   height: 100%;
+}
+
+/* SHOPS 메인 사진 슬라이드: 4장이 3초씩 번갈아 보이기 (총 12초 반복) */
+.hero .slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  animation: heroFade 12s infinite;
+}
+
+.hero .slide:nth-of-type(2) {
+  animation-delay: 3s;
+}
+
+.hero .slide:nth-of-type(3) {
+  animation-delay: 6s;
+}
+
+.hero .slide:nth-of-type(4) {
+  animation-delay: 9s;
+}
+
+/* 12초 중 25%(3초) 동안 보이고, 앞뒤로 살짝 겹치며 부드럽게 바뀜 */
+@keyframes heroFade {
+  0% {
+    opacity: 0;
+  }
+
+  4% {
+    opacity: 1;
+  }
+
+  25% {
+    opacity: 1;
+  }
+
+  29% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 0;
+  }
 }
 
 /* 사진 위 글자가 잘 보이도록 어둡게 덮기 */
@@ -732,6 +787,9 @@ img {
     height: 560px;
   }
 
+  /* ★ SHOPS 메인 배너 높이 조절 ★
+     아래 height 숫자만 바꾸면 SHOPS 배너 높이만 바뀌어요. (PC 화면, 1024px 이상)
+     예) 600px, 800px, 1000px */
   .hero.short {
     height: 420px;
   }
