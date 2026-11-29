@@ -1,77 +1,152 @@
 <!doctype html>
 <html lang="ko">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>오늘의 베이글 | Bagel Journey</title>
+  <title>오늘의 베이글 | BAGEL JOURNEY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap"
+    rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
+  <!-- 공통 헤더 -->
   <header class="site-header">
     <a class="logo" href="index.html">BAGEL JOURNEY</a>
-    <nav>
+    <nav class="gnb" aria-label="주 메뉴">
       <a href="index.html">HOME</a>
       <a href="history.html">HISTORY</a>
-      <a class="current" href="shops.html">SHOPS</a>
+      <a class="current" aria-current="page" href="shops.html">SHOPS</a>
     </nav>
     <span class="page-name">SHOPS</span>
   </header>
-  <main id="main">
-<section class="hero shops-hero">
-  <img src="https://images.pexels.com/photos/6412953/pexels-photo-6412953.jpeg?w=1600" alt="">
-  <div class="hero-shade"></div>
-  <div class="hero-copy"><p class="label">SHOPS</p><h1>BAGELS TODAY</h1><p>국내 2곳 · 해외 2곳</p></div>
-</section>
-<nav class="section shop-nav"><a href="#korea">KOREA ↓</a><a href="#world">WORLD ↓</a></nav>
-<section class="section shop-section" id="korea">
-  <h2>KOREA</h2><div class="shop-grid">
-  <article class="shop-card" id="dosan">
-  <div class="shop-photo"><img src="https://images.pexels.com/photos/7962412/pexels-photo-7962412.jpeg?w=850" alt="노릇하게 구운 베이글 여러 개"><p class="photo-caption">베이글 참고 이미지</p></div>
-  <div class="shop-copy"><h3>런던베이글뮤지엄</h3><p class="label">서울 · 도산점</p><p><strong>감자 치즈 베이글</strong></p>
-  <p>감자와 치즈를 조합한 베이글이 대표 메뉴예요. 여러 종류의 베이글과 함께 크림치즈, 잼, 수프도 고를 수 있어요.</p><a class="arrow" href="https://english.visitseoul.net/restaurants/LondonBagelMuseumDosan/ENPxyqzye">가게 정보 ↗</a></div>
-</article>
-  <article class="shop-card" id="hannam">
-  <div class="shop-photo"><img src="https://images.pexels.com/photos/6412953/pexels-photo-6412953.jpeg?w=850" alt="베이글 샌드위치 참고 사진"><p class="photo-caption">베이글 참고 이미지</p></div>
-  <div class="shop-copy"><h3>코끼리베이글</h3><p class="label">서울 · 한남점</p><p><strong>생크림 베이글</strong></p>
-  <p>참나무 장작 화덕에 구운 베이글 사이에 생크림을 채운 메뉴가 대표적이에요.</p><a class="arrow" href="https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f6896014-6896-46d6-bc98-12b147e0f488">가게 정보 ↗</a></div>
-</article>
-  </div>
-</section>
-<section class="section shop-section" id="world">
-  <h2>WORLD</h2><div class="shop-grid">
-  <article class="shop-card" id="new-york">
-  <div class="shop-photo"><img src="https://images.pexels.com/photos/9691647/pexels-photo-9691647.jpeg?w=850" alt="연어를 넣은 베이글 샌드위치 참고 사진"><p class="photo-caption">베이글 참고 이미지</p></div>
-  <div class="shop-copy"><h3>Ess-a-Bagel</h3><p class="label">미국 · 뉴욕</p><p><strong>베이글과 크림치즈 · 연어 조합</strong></p>
-  <p>베이글과 여러 종류의 크림치즈를 고를 수 있는 뉴욕 베이글 가게예요. 연어를 더하면 델리 스타일로 즐길 수 있어요.</p><a class="arrow" href="https://essabagel.com/menu/">가게 정보 ↗</a></div>
-</article>
-  <article class="shop-card" id="montreal">
-  <div class="shop-photo"><img src="https://images.pexels.com/photos/7962412/pexels-photo-7962412.jpeg?w=850" alt="참깨를 뿌린 베이글 참고 사진"><p class="photo-caption">베이글 참고 이미지</p></div>
-  <div class="shop-copy"><h3>St-Viateur Bagel</h3><p class="label">캐나다 · 몬트리올</p><p><strong>참깨 베이글</strong></p>
-  <p>반죽을 손으로 빚고 꿀물에 데친 뒤 장작 오븐에 구워요. 참깨 토핑은 가게에서 소개하는 전통적인 선택지예요.</p><a class="arrow" href="https://stviateurbagel.com/pages/how-they-are-made">가게 정보 ↗</a></div>
-</article>
-  </div>
-</section>
-<section class="section sources" id="sources">
-  <h2>자료 및 사진 출처</h2>
-    <p>가게 정보는 각 카드에 연결된 공식 메뉴와 관광 안내를 참고했어요.</p>
-    <ul>
-      <li><a href="https://www.smithsonianmag.com/arts-culture/a-brief-history-of-the-bagel-49555497/">Smithsonian Magazine · 베이글의 역사</a></li>
-      <li><a href="https://www.history.com/articles/from-new-york-to-montreal-whats-in-a-bagel">HISTORY · 뉴욕과 몬트리올의 베이글</a></li>
-      <li><a href="https://www.pexels.com/photo/close-up-photo-of-bagels-7962412/">Pexels · 베이글 클로즈업</a></li>
-      <li><a href="https://www.pexels.com/photo/a-close-up-shot-of-a-bagel-sandwich-on-a-plate-9691647/">Pexels · 연어 베이글 샌드위치</a></li>
-      <li><a href="https://www.pexels.com/photo/close-up-shot-of-a-person-holding-a-bagel-sandwich-6412953/">Pexels · 베이글 샌드위치</a></li>
-    </ul>
-</section>
+
+  <main>
+    <!-- 메인 비주얼 -->
+    <section class="hero short">
+      <!-- 3초마다 바뀌는 사진 4장 (CSS 애니메이션) -->
+      <img class="slide" src="img/hero-shops_01.jpg" alt="나무 진열대에 베이글이 가득한 베이글 가게 내부">
+      <img class="slide" src="img/hero-shops_02.jpg" alt="St-Viateur Bagel 매장 외관">
+      <img class="slide" src="img/hero-shops_03.jpeg" alt="Ess-a-Bagel 매장 외관">
+      <img class="slide" src="img/hero-shops_04.jpeg" alt="베이글 가게 앞에 서 있는 제빵사">
+      <div class="hero-text">
+        <p class="eyebrow">SHOPS</p>
+        <h1>BAGELS TODAY</h1>
+        <p>국내 2곳 · 해외 2곳</p>
+      </div>
+    </section>
+
+    <!-- 같은 페이지 안 바로가기 -->
+    <nav class="jump" aria-label="가게 바로가기">
+      <div class="inner">
+        <a href="#korea">KOREA ↓</a>
+        <a href="#world">WORLD ↓</a>
+      </div>
+    </nav>
+
+    <!-- 국내 가게 -->
+    <section class="section" id="korea">
+      <div class="inner">
+        <h2 class="section-title">KOREA</h2>
+        <div class="card-row two">
+          <article class="shop-card" id="dosan">
+            <img src="img/shop-london-bagel-museum.jpg" alt="런던베이글뮤지엄의 감자 치즈 베이글">
+            <div class="shop-text">
+              <h3>런던베이글뮤지엄</h3>
+              <p class="meta">서울 · 도산점</p>
+              <p><strong>감자 치즈 베이글</strong> 감자와 치즈를 조합한 베이글이 대표 메뉴예요. 크림치즈와 수프도 함께 고를 수 있어요.</p>
+              <a class="btn-line light" target="_blank" rel="noopener"
+                href="https://www.londonbagelmuseum.com/brand/london-bagel-museum.html">가게 정보
+                →</a>
+            </div>
+          </article>
+          <article class="shop-card" id="hannam">
+            <img src="img/shop-kokkiri-bagel.jpg" alt="코끼리베이글의 생크림 베이글">
+            <div class="shop-text">
+              <h3>코끼리베이글</h3>
+              <p class="meta">서울</p>
+              <p><strong>플레인 · 크림치즈 생크림</strong> 참나무 장작 화덕에 구운 베이글 사이에 생크림을 가득 채운 메뉴가 대표적이에요.</p>
+              <a class="btn-line light" target="_blank" rel="noopener" href="https://www.instagram.com/kokkilibagel/">가게
+                정보 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 해외 가게 -->
+    <section class="section" id="world">
+      <div class="inner">
+        <h2 class="section-title">WORLD</h2>
+        <div class="card-row two">
+          <article class="shop-card" id="new-york">
+            <img src="img/shop-ess-a-bagel.jpeg" alt="Ess-a-Bagel의 연어 베이글">
+            <div class="shop-text">
+              <h3>Ess-a-Bagel</h3>
+              <p class="meta">미국 · 뉴욕</p>
+              <p><strong>크림치즈 · 연어 조합</strong> 1976년 시작된 뉴욕의 가족 베이글 가게예요. 연어를 더하면 델리 스타일로 즐길 수 있어요.</p>
+              <a class="btn-line light" target="_blank" rel="noopener" href="https://www.ess-a-bagel.com/">가게 정보 →</a>
+            </div>
+          </article>
+          <article class="shop-card" id="montreal">
+            <img src="img/shop-st-viateur.jpeg" alt="St-Viateur Bagel의 참깨 베이글">
+            <div class="shop-text">
+              <h3>St-Viateur Bagel</h3>
+              <p class="meta">캐나다 · 몬트리올</p>
+              <p><strong>참깨 베이글</strong> 1957년부터 반죽을 손으로 빚고 꿀물에 데친 뒤 장작 오븐에 구워 왔어요.</p>
+              <a class="btn-line light" target="_blank" rel="noopener" href="https://stviateurbagel.com/">가게 정보 →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 자료 출처 -->
+    <section class="section sources" id="sources">
+      <div class="inner">
+        <h2>자료 출처</h2>
+        <ul>
+          <li><a href="https://www.smithsonianmag.com/arts-culture/a-brief-history-of-the-bagel-49555497/">Smithsonian
+              Magazine · A Brief History of the Bagel</a></li>
+          <li><a href="https://stviateurbagel.com/pages/our-story">St-Viateur Bagel · Our Story</a></li>
+          <li><a href="https://www.ess-a-bagel.com/our-story-1/">Ess-a-Bagel · Our Story</a></li>
+          <li>가게 정보는 각 카드에 연결한 공식 사이트와 공식 인스타그램을 참고했어요.</li>
+        </ul>
+      </div>
+    </section>
+
+    <p class="wordmark" aria-hidden="true">BAGEL</p>
   </main>
-  <div class="wordmark">BAGEL</div>
-  <footer class="site-footer" id="project">
-    <a class="logo" href="index.html">BAGEL JOURNEY</a>
-    <div class="footer-grid">
-      <div><h2>MENU</h2><a href="index.html">HOME</a> <a href="history.html">HISTORY</a> <a href="shops.html">SHOPS</a></div>
-      <div><h2>ABOUT</h2><a href="history.html">베이글의 역사</a><a href="shops.html">오늘의 베이글 가게</a></div>
-      <div><h2>INFORMATION</h2><a href="shops.html#sources">자료 출처</a><p>웹퍼블리싱 직무수행능력평가 1</p></div>
+
+  <!-- 공통 푸터 -->
+  <footer class="site-footer">
+    <div class="inner">
+      <a class="logo" href="index.html">BAGEL JOURNEY</a>
+      <div class="footer-cols">
+        <div>
+          <h2>MENU</h2>
+          <a href="index.html">HOME</a>
+          <a href="history.html">HISTORY</a>
+          <a href="shops.html">SHOPS</a>
+        </div>
+        <div>
+          <h2>ABOUT</h2>
+          <a href="history.html">베이글의 역사</a>
+          <a href="shops.html">유명한 베이글 가게</a>
+        </div>
+        <div>
+          <h2>INFORMATION</h2>
+          <a href="shops.html#sources">자료 출처</a>
+          <p>웹퍼블리싱 직무수행능력평가 1</p>
+        </div>
+      </div>
+      <small>© BAGEL JOURNEY · WEB PUBLISHING PROJECT</small>
     </div>
-    <small>© BAGEL JOURNEY · WEB PUBLISHING PROJECT</small>
   </footer>
 </body>
+
 </html>
